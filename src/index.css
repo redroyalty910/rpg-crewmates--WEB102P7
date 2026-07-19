@@ -1,0 +1,575 @@
+:root {
+  --pink: #ffc4dc;
+  --peach: #ffd0b5;
+  --yellow: #fff0ad;
+  --green: #c8f0cf;
+  --blue: #c7e5ff;
+  --purple: #ddc9ff;
+  --dark-purple: #72578f;
+  --text: #51445f;
+  --muted-text: #786b83;
+  --card: #fffaff;
+  --border: #d8c6e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+
+  background: linear-gradient(
+    135deg,
+    #ffeaf3,
+    #fff5d8,
+    #e9f8ff,
+    #efffed
+  );
+
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.navbar {
+  padding: 20px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: rgba(255, 250, 255, 0.9);
+  border-bottom: 2px solid var(--purple);
+}
+
+.logo {
+  color: var(--dark-purple);
+  font-size: 21px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  padding: 9px 15px;
+
+  color: var(--text);
+  background-color: var(--purple);
+
+  border-radius: 20px;
+
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links a:nth-child(2) {
+  background-color: var(--yellow);
+}
+
+.nav-links a:nth-child(3) {
+  background-color: var(--blue);
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+.main-content {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page {
+  padding: 60px 0;
+}
+
+.page h1 {
+  margin-top: 0;
+  color: var(--dark-purple);
+  font-size: 42px;
+}
+
+.page p {
+  max-width: 650px;
+  color: var(--muted-text);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.home-buttons {
+  margin-top: 30px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.button {
+  display: inline-block;
+
+  padding: 13px 20px;
+
+  border: 2px solid var(--border);
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    var(--pink),
+    var(--purple)
+  );
+
+  color: var(--text);
+
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+
+.secondary-button {
+  background: var(--card);
+}
+
+.crewmate-form {
+  max-width: 750px;
+  margin-top: 35px;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  padding: 25px;
+
+  background-color: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+}
+
+.form-section:nth-of-type(1) {
+  border-color: var(--pink);
+}
+
+.form-section:nth-of-type(2) {
+  border-color: var(--peach);
+}
+
+.form-section:nth-of-type(3) {
+  border-color: var(--yellow);
+}
+
+.form-section:nth-of-type(4) {
+  border-color: var(--green);
+}
+
+.form-section:nth-of-type(5) {
+  border-color: var(--blue);
+}
+
+.form-section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+
+  color: var(--dark-purple);
+  font-size: 20px;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 10px;
+
+  color: var(--dark-purple);
+
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 13px;
+
+  border: 2px solid var(--border);
+  border-radius: 10px;
+
+  background-color: white;
+  color: var(--text);
+
+  font-size: 16px;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+  outline: none;
+  border-color: var(--dark-purple);
+}
+
+.form-section textarea {
+  resize: vertical;
+}
+
+.option-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.option-button {
+  padding: 12px 18px;
+
+  border: 2px solid var(--border);
+  border-radius: 20px;
+
+  background-color: var(--pink);
+  color: var(--text);
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.option-button:nth-child(2) {
+  background-color: var(--yellow);
+}
+
+.option-button:nth-child(3) {
+  background-color: var(--green);
+}
+
+.option-button:nth-child(4) {
+  background-color: var(--blue);
+}
+
+.option-button:hover {
+  opacity: 0.8;
+}
+
+.selected-option {
+  border-color: var(--dark-purple);
+
+  background: linear-gradient(
+    135deg,
+    var(--pink),
+    var(--yellow),
+    var(--green),
+    var(--blue),
+    var(--purple)
+  );
+}
+
+.submit-button {
+  padding: 14px 24px;
+
+  border: 2px solid var(--border);
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    var(--yellow),
+    var(--peach),
+    var(--pink)
+  );
+
+  color: var(--text);
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  opacity: 0.8;
+}
+
+.error-message {
+  padding: 12px;
+
+  color: #9f4568;
+  background-color: #ffd8e6;
+
+  border: 2px solid #ffabc8;
+  border-radius: 10px;
+
+  font-weight: bold;
+}
+
+.gallery-heading {
+  margin-bottom: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.gallery-heading h1 {
+  margin-bottom: 10px;
+}
+
+.gallery-heading p {
+  margin-bottom: 0;
+}
+
+.crew-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(260px, 1fr)
+  );
+
+  gap: 24px;
+}
+
+.crew-card {
+  padding: 25px;
+
+  background-color: var(--card);
+  border: 2px solid var(--purple);
+  border-radius: 16px;
+
+  box-shadow: 0 8px 20px
+    rgba(114, 87, 143, 0.15);
+}
+
+.crew-card h2 {
+  margin-top: 18px;
+  margin-bottom: 20px;
+
+  color: var(--dark-purple);
+  font-size: 26px;
+}
+
+.crew-card p {
+  margin: 9px 0;
+
+  color: var(--muted-text);
+  font-size: 16px;
+}
+
+.crew-card strong {
+  color: var(--text);
+}
+
+.crew-color {
+  width: 100%;
+  height: 12px;
+
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+.card-buttons {
+  margin-top: 24px;
+
+  display: flex;
+  gap: 10px;
+}
+
+.card-link {
+  flex: 1;
+
+  padding: 11px;
+
+  border: 2px solid var(--border);
+  border-radius: 20px;
+
+  background-color: var(--blue);
+  color: var(--text);
+
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.edit-link {
+  background-color: var(--pink);
+}
+
+.card-link:hover {
+  opacity: 0.8;
+}
+
+.empty-crew {
+  padding: 45px;
+
+  background-color: var(--card);
+  border: 3px dashed var(--purple);
+  border-radius: 16px;
+
+  text-align: center;
+}
+
+.empty-crew h2 {
+  margin-top: 0;
+  color: var(--dark-purple);
+}
+
+.empty-crew p {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 25px;
+}
+
+.back-link {
+  display: inline-block;
+
+  margin-bottom: 25px;
+  padding: 9px 14px;
+
+  color: var(--dark-purple);
+  background-color: var(--purple);
+
+  border-radius: 20px;
+
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  opacity: 0.8;
+}
+
+.details-card {
+  max-width: 800px;
+  padding: 35px;
+
+  background-color: var(--card);
+  border: 2px solid var(--purple);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 25px
+    rgba(114, 87, 143, 0.15);
+}
+
+.details-color {
+  width: 100%;
+  height: 16px;
+
+  margin-bottom: 25px;
+
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+.crewmate-number {
+  margin-bottom: 8px;
+
+  color: var(--muted-text);
+
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.details-card h1 {
+  margin-bottom: 30px;
+
+  color: var(--dark-purple);
+  font-size: 45px;
+}
+
+.details-information {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.details-item {
+  padding: 20px;
+
+  background-color: var(--yellow);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+}
+
+.details-item:nth-child(2) {
+  background-color: var(--green);
+}
+
+.details-item:nth-child(3) {
+  background-color: var(--pink);
+}
+
+.details-item span {
+  display: block;
+  margin-bottom: 8px;
+
+  color: var(--muted-text);
+
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.details-item strong {
+  color: var(--text);
+  font-size: 19px;
+}
+
+.description-section {
+  margin-top: 25px;
+  padding: 25px;
+
+  background-color: var(--blue);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+}
+
+.description-section h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+
+  color: var(--dark-purple);
+}
+
+.description-section p {
+  margin-bottom: 0;
+
+  color: var(--muted-text);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.details-buttons {
+  margin-top: 25px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.delete-button {
+  padding: 14px 24px;
+
+  border: 2px solid #e697b4;
+  border-radius: 22px;
+
+  background-color: #ffd2e1;
+  color: #964764;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  opacity: 0.8;
+}
